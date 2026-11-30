@@ -8,3 +8,7 @@
 __pycache__/
 *.py[cod]
 *.joblib
+
+/backend/.env
+/backend/target/
+/frontend/node_modules/
