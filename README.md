@@ -22,11 +22,10 @@
 [▶ MindChat 시연 영상 보기](https://github.com/jykang712/mindchat/issues/1#issue-6761012109)
 
 
-<!-- 화면을 캡처해 저장소에 추가한 뒤 아래 주석을 해제하세요.
 | 채팅과 감정 분석 | 월별 감정 달력 |
 | --- | --- |
-| ![채팅과 감정 분석 화면](docs/images/chat.png) | ![월별 감정 달력 화면](docs/images/calendar.png) |
- -->
+| ![채팅과 감정 분석 화면](mindchat_docs/images/오늘의대화_스크린샷 2026-12-03 142656.png) | ![월별 감정 달력 화면](mindchat_docs/images/마음기록_스크린샷 2026-12-03 142803.png) |
+
 
 ## 주요 기능
 
